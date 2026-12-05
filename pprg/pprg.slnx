@@ -11,4 +11,11 @@
     <Project Path="8nov/task5/task5.csproj" />
     <Project Path="8nov/task6/task6.csproj" />
   </Folder>
+  <Folder Name="/22nov/">
+    <Project Path="22nov/task1/task1.csproj" />
+    <Project Path="22nov/task2/task2.csproj" />
+    <Project Path="22nov/task3/task3.csproj" />
+    <Project Path="22nov/task4/task4.csproj" />
+    <Project Path="22nov/task5/task5.csproj" />
+  </Folder>
 </Solution>
